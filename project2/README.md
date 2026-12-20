@@ -1,10 +1,6 @@
-# vibeproject
+# 五子棋 · 古典棋韵
 
-It collects my vibe coding.
-
----
-
-**五子棋 · 古典棋韵** — 基于纯 HTML/CSS/JavaScript 的古典中国风五子棋游戏。
+基于纯 HTML/CSS/JavaScript 的古典中国风五子棋游戏，零外部依赖，单文件运行。
 
 - 文件：`gomoku.html`（单页应用，零外部依赖）
 - 运行方式：直接在浏览器打开 `gomoku.html` 即可（无需构建、无需服务器）

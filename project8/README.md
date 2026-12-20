@@ -181,6 +181,7 @@ node tools/check-net.js    # 联机端到端实测（两个独立无头 Edge，�
 ```
 project8/
 ├── inkwar.html          # 全部代码（HTML + CSS + JS，逻辑与 UI 分两个 script 块）
+├── pelican-bike.html    # 同目录独立小作品：鹈鹕骑自行车 SVG 循环动画（与墨战无关）
 ├── docs/
 │   ├── 需求文档.md       # 玩法需求 / 数值表 / 5 张流程图 / 原型线框 / 验收标准
 │   ├── 架构设计.md       # 分层设计 / 数据结构 / AI 设计 / 测试策略 / 联机演进预留
